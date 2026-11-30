@@ -1,0 +1,51 @@
+{
+  "name": "dsh-lazy-tools",
+  "version": "0.2.0",
+  "description": "On-demand tool loading for DeepSeek Harness: keep a handful of hot tools resident, defer the rest behind a searchable index. Cuts the per-turn tool-definition payload from ~130K characters to ~15K.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "tools",
+    "lazy-loading",
+    "context-window",
+    "token-saving",
+    "tool-search"
+  ],
+  "homepage": "https://github.com/Leafseaquiet/dsh-lazy-tools#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Leafseaquiet/dsh-lazy-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Leafseaquiet/dsh-lazy-tools/issues"
+  },
+  "author": "Leafseaquiet",
+  "engines": {
+    "node": ">=20"
+  }
+}
