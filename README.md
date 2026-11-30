@@ -28,12 +28,12 @@ share of prompt    85.6%  ->  ~12%
 
 ## Install
 
-Clone the repo and point your profile at it:
+Add it to your DSH profile as a bundle:
 
 ```json
 {
   "dependencies": {
-    "dsh-lazy-tools": "file:/path/to/dsh-lazy-tools"
+    "dsh-lazy-tools": "^0.2.0"
   },
   "dsh": {
     "profile": {
@@ -43,7 +43,9 @@ Clone the repo and point your profile at it:
 }
 ```
 
-Restart DSH. On first run it writes `~/.dsh/lazy-tools.json`.
+That file is `~/.dsh/profiles/<profile>/package.json`. Run `npm install` in that directory, then restart DSH. On first run it writes `~/.dsh/lazy-tools.json`.
+
+Working from a local checkout instead? Use `"dsh-lazy-tools": "file:/path/to/dsh-lazy-tools"`.
 
 Node 20+. No runtime dependencies — standard library only.
 

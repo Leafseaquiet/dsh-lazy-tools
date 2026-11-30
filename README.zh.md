@@ -28,12 +28,12 @@ system prompt 占比 85.6%  →  ~12%
 
 ## 安装
 
-克隆下来，把目录加进 profile 的 `dependencies` 和 `dsh.profile.bundles`：
+把它加进 profile 的 `dependencies` 和 `dsh.profile.bundles`：
 
 ```json
 {
   "dependencies": {
-    "dsh-lazy-tools": "file:/path/to/dsh-lazy-tools"
+    "dsh-lazy-tools": "^0.2.0"
   },
   "dsh": {
     "profile": {
@@ -43,7 +43,9 @@ system prompt 占比 85.6%  →  ~12%
 }
 ```
 
-重启 DSH 生效。首次运行会自动写出 `~/.dsh/lazy-tools.json`。
+也就是 `~/.dsh/profiles/<profile>/package.json`。在那个目录里 `npm install`，然后重启 DSH。首次运行会自动写出 `~/.dsh/lazy-tools.json`。
+
+想用本地克隆？把版本号换成 `"file:/path/to/dsh-lazy-tools"`。
 
 要求 Node 20+（只用到标准库，没别的依赖）。
 
