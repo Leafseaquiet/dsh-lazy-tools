@@ -1,6 +1,6 @@
 {
   "name": "dsh-lazy-tools",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "On-demand tool loading for DeepSeek Harness: keep a handful of hot tools resident, defer the rest behind a searchable index. Cuts the per-turn tool-definition payload from ~130K characters to ~15K.",
   "type": "module",
   "main": "lib/index.js",
