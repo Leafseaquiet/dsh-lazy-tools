@@ -6,5 +6,5 @@
 # 行 id 与包名、Client module id 必须完全一致——client-plugin 约定靠这三个对齐
 # 把 Host 行和浏览器端的 bundle 认成同一个插件，不一致时 client 会加载但 host 挂不上。
 - insert:
-    - id: dsh-lazy-tools-shenji
-      name: 'dsh-lazy-tools-shenji'
+    - id: dsh-lazy-tools
+      name: 'dsh-lazy-tools'

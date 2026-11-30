@@ -9,7 +9,7 @@
  * 会撞 "already been declared"，插件直接死掉。函数作用域让重复执行安全。
  */
 (function () {
-  const PREFIX = '/.dsh-lazy-tools-shenji'
+  const PREFIX = '/.dsh-lazy-tools'
 
   const styles = `
 .lt-page { display: flex; flex-direction: column; gap: 20px; max-width: 860px; }
@@ -67,7 +67,7 @@
   ]
 
   window.__ModuleLoader__.load({
-    id: 'dsh-lazy-tools-shenji',
+    id: 'dsh-lazy-tools',
     factory: (require) => {
       const React = require('react')
       const h = React.createElement
@@ -235,7 +235,7 @@
         )
       }
 
-      const name = 'dsh-lazy-tools-shenji'
+      const name = 'dsh-lazy-tools'
       const inject = ['slots']
 
       function apply(ctx) {
